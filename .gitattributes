@@ -1,0 +1,2 @@
+# Linux 执行入口使用 LF
+*.sh text eol=lf

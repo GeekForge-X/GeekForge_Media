@@ -1,0 +1,63 @@
+# CMake 构建、验证工具与临时依赖
+/build/
+
+# 本地运行记录
+*.log
+
+# 本地凭据、密钥与环境变量（保留示例）
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+*.key
+*.p12
+*.pfx
+private.pem
+privkey*.pem
+*-key.pem
+id_rsa
+id_ed25519
+
+# 本机编辑器、AI 工具与个人工作记录
+.codex/
+.cursor/
+.claude/
+.vscode/
+.idea/
+.devcontainer/
+.clangd
+.ssh/
+GITHUB_AUDIT/
+*.bak
+*~
+
+# 上游参考实现与验证稿
+/reference/
+/src/yolov8/image_utils_reference.c
+
+# 用户说明仅保留根 README，授权与版权声明例外
+*.md
+*.markdown
+*.mdx
+!/README.md
+.gitkeep
+
+# 排除文档树中的附属资料，允许逐个保留必要文件
+/docs/**/*
+!/docs/**/
+/doc/**/*
+!/doc/**/
+!LICENSE
+!LICENSE.*
+!LICENSE-*
+!LICENCE
+!LICENCE.*
+!NOTICE
+!NOTICE.*
+!COPYING
+!COPYING.*
+!COPYRIGHT
+!COPYRIGHT.*
+!THIRD_PARTY_NOTICES*
+!THIRD-PARTY-NOTICES*
